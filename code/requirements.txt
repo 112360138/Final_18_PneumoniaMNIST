@@ -1,0 +1,8 @@
+numpy
+torch
+torchvision
+medmnist>=3.0
+scikit-image
+scikit-learn
+scipy
+matplotlib
