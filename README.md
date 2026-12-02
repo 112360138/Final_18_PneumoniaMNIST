@@ -11,11 +11,26 @@
 | 項目 | 位置 |
 |---|---|
 | 完整 pipeline（Colab notebook） | [`code/final_pipeline.ipynb`](code/final_pipeline.ipynb) ｜ [在 Colab 開啟](https://colab.research.google.com/github/112360138/Final_18_PneumoniaMNIST/blob/main/code/final_pipeline.ipynb) |
-| 完整版投影片 | [`slides/期末_18_完整.pptx`](slides/) |
-| 短版投影片（10 分鐘報告） | [`slides/期末_18_短版.pptx`](slides/) |
+| 完整版投影片 | [`slides/期末_18_完整.pptx`](slides/期末_18_完整.pptx) |
+| 短版投影片（10 分鐘報告） | [`slides/期末_18_短版.pptx`](slides/期末_18_短版.pptx) |
 | 10 分鐘報告影片（YouTube，不公開） | YOUTUBE_LINK |
 | 主要結果（數字與圖） | [`results/`](results/) |
 | 資料取得方式 | 見下方〈資料〉 |
+
+## 主要結果（Colab T4，`results/results.json`）
+
+| 模型 | test AUC | AUC 95% CI | test ACC |
+|---|---|---|---|
+| 論文 ResNet-18 (28) | 0.944 | — | 0.854 |
+| 重現 ResNet-18 (28) | 0.9427 ± 0.0088 | [0.921, 0.962] | 0.8446 ± 0.0035 |
+| SmallCNN（HW2 設定，3 seeds） | 0.9584 ± 0.0089 | [0.942, 0.973] | 0.8435 ± 0.0588 |
+| HW2 存下的 hw2_cnn.pt | 0.9682 | [0.955, 0.979] | 0.8782 |
+
+- ResNet-18 (28) 照論文設定重現：AUC 與論文相差 0.001，在信賴區間內。
+- 盛行率校正（Chap 12）：HW2 模型的 ACC 0.878 → 0.910，AUC 不變。
+- 資料洩漏檢查：train 與 test 之間沒有重複影像；train 與 val 有 8 張逐像素相同；資料沒有病人 ID，病人層級洩漏無法排除。
+- CLAHE 前處理、HW5 合成資料擴增：沒有可靠的提升。
+- 所有圖在 [`results/figs/`](results/figs/)；執行過的 notebook（含輸出）即 `code/final_pipeline.ipynb`。
 
 ## 重跑步驟（code/）
 
