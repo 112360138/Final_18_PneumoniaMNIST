@@ -2,7 +2,7 @@
 
 - **課程**：智慧醫療影像與訊號處理（115-1）
 - **組號**：第 18 組
-- **組員**：劉富沛（112360138，電子四甲）— 本組僅一人，專題全部由本人完成（原組員退選）
+- **組員**：劉富沛（112360138，電子四甲）— 本組僅一人，專題全部由本人完成
 - **題目**：用課程作業（HW1–HW5）的模組串成一條完整 pipeline，在 PneumoniaMNIST 上重現 MedMNIST v2 論文的 ResNet-18 baseline，並延伸三個實驗：前處理消融、盛行率校正、合成資料擴增；最後用 CAM 分析失敗案例。
 - **目標論文**：Yang J. et al., "MedMNIST v2 — A large-scale lightweight benchmark for 2D and 3D biomedical image classification," *Scientific Data* 10, 41 (2023). https://doi.org/10.1038/s41597-022-01721-8
 
