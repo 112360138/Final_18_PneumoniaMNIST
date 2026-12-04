@@ -13,7 +13,7 @@
 | 完整 pipeline（Colab notebook） | [`code/final_pipeline.ipynb`](code/final_pipeline.ipynb) ｜ [在 Colab 開啟](https://colab.research.google.com/github/112360138/Final_18_PneumoniaMNIST/blob/main/code/final_pipeline.ipynb) |
 | 完整版投影片 | [`slides/期末_18_完整.pptx`](slides/期末_18_完整.pptx) |
 | 短版投影片（10 分鐘報告） | [`slides/期末_18_短版.pptx`](slides/期末_18_短版.pptx) |
-| 10 分鐘報告影片（YouTube，不公開） | YOUTUBE_LINK |
+| 10 分鐘報告影片（YouTube，不公開，9:23） | [YouTube 影片](https://youtu.be/xmvv_GjNR1E) |
 | 主要結果（數字與圖） | [`results/`](results/) |
 | 資料取得方式 | 見下方〈資料〉 |
 
@@ -63,8 +63,8 @@
 
 ## 使用權限
 
-公開級（下載即可用，CC BY 4.0，需標註出處）。可以在 Colab 上運算、可以公開程式與模型、可以發表結果；限制與依據見完整版投影片「資料使用權限」一節。
+公開級（下載即可用，CC BY 4.0，需標註出處）。可以在 Colab 上運算、可以公開程式與模型、可以發表結果；限制與依據見完整版投影片「5 資料使用權限」。
 
 ## AI 使用聲明
 
-見完整版投影片最後一節。
+見完整版投影片「6 分工與 AI 使用聲明」。
